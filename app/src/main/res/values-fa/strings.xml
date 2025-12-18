@@ -158,4 +158,5 @@
     <string name="plan_a_robbery">برنامه‌ریزی یک سرقت</string>
     <string name="please_provide_display_over_other_apps_permission_to_access_this_feature">لطفاً مجوز نمایش روی سایر برنامه‌ها را برای دسترسی به این ویژگی فراهم کنید</string>
     <string name="find_digipaws_and_press_enable">دیجی‌پاز را پیدا کنید و روی فعال‌سازی فشار دهید</string>
+    <string name="help_time_limit_blocker">این گزینه پس از رسیدن به محدودیت زمانی روزانه، برنامه‌های انتخاب‌شده را مسدود می‌کند.</string>
 </resources>

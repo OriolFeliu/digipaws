@@ -169,6 +169,7 @@ Ativar isso desbloquearia o seguinte no DigiPaws:\n1. Contar o número de reels/
     <string name="are_you_sure_you_want_to_turn_on_anti_uninstall_there_is_no_turning_back">VOCÊ TEM CERTEZA DE QUE DESEJA ATIVAR O ANTI-UNINSTALL? Não há como voltar atrás...</string>
     <string name="about_view_blocker">Sobre o View Blocker</string>
     <string name="this_option_has_the_ability_to_block_youtube_shorts_and_instagram_reels_while_allowing_access_to_other_app_features">Esta opção tem a capacidade de bloquear o YouTube Shorts e o Instagram Reels, permitindo acesso a outros recursos do aplicativo.</string>
+    <string name="help_time_limit_blocker">Esta opção bloqueia as aplicações selecionadas quando o limite diário de tempo é atingido.</string>
     <string name="configure_blocker">Configurar o Blocker</string>
     <string name="select_apps">Selecionar aplicativos</string>
     <string name="setup_auto_focus">Configurar foco automático</string>

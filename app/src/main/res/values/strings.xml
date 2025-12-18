@@ -172,4 +172,8 @@
     <string name="join_telegram">Join Telegram</string>
     <string name="guide">Guide</string>
     <string name="go_back">Go back</string>
+    <string name="help_time_limit_blocker" >This option blocks selected apps once the daily time limit is reached.</string>
+    <string name="time_limit_blocker" >Time Limit Blocker</string>
+    <string name="about_time_limit_blocker">About Time Limit Blocker</string>
+    <string name="set_time_limit">Set Time Limit</string>
 </resources>

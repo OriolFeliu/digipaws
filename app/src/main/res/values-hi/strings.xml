@@ -7,4 +7,5 @@
     <string name="anti_uninstall">अन्‍इंस्‍टॉल प्रतिबंधक</string>
     <string name="usage_tracker">उपयोग निगरानी</string>
     <string name="view_reel_blocker">व्यू/रील प्रतिबंधक</string>
+    <string name="help_time_limit_blocker">यह विकल्प दैनिक समय सीमा पूरी होने पर चयनित ऐप्स को ब्लॉक कर देता है।</string>
 </resources>

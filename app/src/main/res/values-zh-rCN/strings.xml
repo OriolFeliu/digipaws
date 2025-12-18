@@ -168,6 +168,7 @@
     <string name="are_you_sure_you_want_to_turn_on_anti_uninstall_there_is_no_turning_back">你确定要开启防卸载? There is no turning back...</string>
     <string name="about_view_blocker">About View Blocker</string>
     <string name="this_option_has_the_ability_to_block_youtube_shorts_and_instagram_reels_while_allowing_access_to_other_app_features">此选项可以阻止 YouTube Shorts 和 Instagram Reels，同时允许访问其他应用功能。</string>
+    <string name="help_time_limit_blocker">此选项会在达到每日时间限制后阻止所选应用。</string>
     <string name="configure_blocker">Configure Blocker</string>
     <string name="select_apps">选择应用</string>
     <string name="setup_auto_focus">计划专注</string>

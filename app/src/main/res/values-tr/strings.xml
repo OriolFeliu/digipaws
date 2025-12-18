@@ -172,6 +172,7 @@
     <string name="are_you_sure_you_want_to_turn_on_anti_uninstall_there_is_no_turning_back">KALDIRMA KORUMASINI AÇMAK İSTEDİĞİNİZE EMİN MİSİNİZ? Geri dönüşü yok...</string>
     <string name="about_view_blocker">Görünüm Engelleyici Hakkında</string>
     <string name="this_option_has_the_ability_to_block_youtube_shorts_and_instagram_reels_while_allowing_access_to_other_app_features">Bu seçenek, diğer uygulama özelliklerine erişime izin verirken YouTube Shorts ve Instagram Reels\'i engelleme yeteneğine sahiptir.</string>
+    <string name="help_time_limit_blocker">Bu seçenek, günlük süre sınırına ulaşıldığında seçilen uygulamaları engeller.</string>
     <string name="configure_blocker">Engelleyiciyi Yapılandır</string>
     <string name="select_apps">Uygulamaları Seç</string>
     <string name="setup_auto_focus">Otomatik Odaklamayı Ayarla</string>

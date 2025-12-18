@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatetable="false">DigiPaws</string>
+    <string name="launcher_options">Opciones del lanzador</string>
+    <string name="focus_mode">Modo de concentración</string>
+    <string name="app_blocker">Bloqueador de aplicaciones</string>
+    <string name="view_reel_blocker">Bloqueador de vistas/reels</string>
+    <string name="keyword_blocker">Bloqueador de palabras clave (BETA)</string>
+    <string name="anti_uninstall">Anti-desinstalación</string>
+    <string name="usage_tracker">Rastreador de uso (BETA)</string>
+    <string name="disabled">Desactivado</string>
+    <string name="select_pinned_apps">Seleccionar aplicaciones fijadas</string>
+    <string name="warning_launcher_settings">Establece DigiPaws como lanzador predeterminado para acceder a esta opción</string>
+    <string name="select_blocked_apps">Seleccionar aplicaciones bloqueadas</string>
+    <string name="start_focus_mode">Iniciar modo de concentración</string>
+    <string name="warning_general_settings">Activa el servicio de accesibilidad general para acceder a esta opción</string>
+    <string name="manage_warning_screen">Gestionar pantalla de aviso</string>
+    <string name="manage_cheat_hours">Gestionar horas de trampa</string>
+    <string name="warning_app_blocker_settings">Activa el servicio de accesibilidad del bloqueador de aplicaciones para gestionar el bloqueo de apps</string>
+    <string name="warning_view_blocker_settings">Activa el servicio de accesibilidad del bloqueador de vistas para gestionar el bloqueo de vistas</string>
+    <string name="add_custom_keywords">Añadir palabras clave personalizadas</string>
+    <string name="manage_keyword_packs">Gestionar paquetes de palabras clave</string>
+    <string name="warning_keywords_settings">Activa el servicio de accesibilidad del bloqueador de palabras clave para gestionar las palabras clave bloqueadas</string>
+    <string name="usage_stats">Estadísticas de uso</string>
+    <string name="manage_overlay_trackers">Gestionar superposición en tiempo real</string>
+    <string name="warning_usage_tracker_settings">Activa el servicio de accesibilidad del rastreador de uso para gestionar los rastreadores</string>
+    <string name="remove_anti_uninstall">Eliminar Anti-desinstalación</string>
+    <string name="add_cheat_hours">Añadir horas de trampa</string>
+    <string name="add">Añadir</string>
+    <string name="save">Guardar</string>
+    <string name="todays_stats">Estadísticas de hoy</string>
+    <string name="you_scrolled_2_d_reels">Has deslizado %2$d reels</string>
+    <string name="your_average_attention_span_was_2_d_mins">Tu tiempo medio de atención fue de %2$d minutos</string>
+    <string name="view_more">Ver más</string>
+    <string name="number_of_reels_scrolled">Número de reels deslizados</string>
+    <string name="average_attention_span">Tiempo medio de atención</string>
+    <string name="apps">Aplicaciones:</string>
+    <string name="remove">Eliminar</string>
+    <string name="write_down_a_keyword">Escribe una palabra clave</string>
+    <string name="select_start_time">Selecciona la hora de inicio</string>
+    <string name="select_end_time">Selecciona la hora de fin</string>
+    <string name="select_apps_to_unblock">Selecciona aplicaciones para desbloquear</string>
+    <string name="disable_proceed_button">Desactivar botón Continuar</string>
+    <string name="display_time_elapsed">Mostrar tiempo transcurrido</string>
+    <string name="display_number_of_reels_scrolled">Mostrar número de reels deslizados</string>
+    <string name="specify_duration_of_focus_mode_in_mins">Especifica la duración del modo de concentración en minutos</string>
+    <string name="block_adult_keywords">Bloquear palabras clave para adultos</string>
+    <string name="warning_message">Mensaje de aviso</string>
+    <string name="allow_viewing_instagram_reels_sent_in_instagram_inbox">Permitir ver reels de Instagram enviados en la bandeja de entrada</string>
+    <string name="allow_opening_the_first_reel_in_feed">Permitir abrir el primer reel del feed</string>
+    <string name="in_warning_changeable_cooldown">Tiempo de espera modificable en el aviso</string>
+    <string name="timed_mode">Modo temporizado</string>
+    <string name="block_all_uninstall_attempts_for_a_set_amount_of_days">Bloquea todos los intentos de desinstalación durante un número determinado de días.</string>
+    <string name="password_mode">Modo con contraseña</string>
+    <string name="block_all_uninstall_attempts_until_you_remove_anti_uninstall_with_a_password">Bloquea todos los intentos de desinstalación hasta que se elimine la protección anti-desinstalación con una contraseña</string>
+    <string name="next">Siguiente</string>
+    <string name="password_mode_desc">Asegúrate de no olvidar esta contraseña. Puede que no puedas salir del modo anti-desinstalación sin ella.</string>
+    <string name="turn_on">Activar</string>
+    <string name="timed_mode_desc">¿Durante cuánto tiempo quieres mantener activada la anti-desinstalación?</string>
+    <string name="turn_on_anti_uninstall">Activar Anti-desinstalación</string>
+    <string name="app_icon">app_icon</string>
+
+    <string name="accessibility_permission_app_blocker">
+    Activar esto desbloqueará lo siguiente en DigiPaws:\n1. Bloqueo de aplicaciones\n\n
+    DigiPaws necesita acceso a los datos de accesibilidad para saber cuándo abres una función específica dentro de una aplicación, como un feed de redes sociales o un juego.
+    Esto permite a DigiPaws bloquear estas funciones según tus preferencias, ayudándote a mantener la concentración y reducir las distracciones en pantalla.\n\n
+    Puedes estar tranquilo, todos los datos de accesibilidad permanecen en tu dispositivo. Nunca compartimos ni transmitimos tus datos, garantizando que tu privacidad esté siempre protegida.
+    \n\n
+</string>
+
+    <string name="accessibility_permission_view_blocker">
+    Activar esto desbloqueará lo siguiente en DigiPaws:\n1. Bloqueo de vistas\n2. Bloquear Reels de Instagram, Shorts de TikTok y YouTube\n\n
+    DigiPaws necesita acceso a los datos de accesibilidad para saber cuándo abres una función específica dentro de una aplicación, como un feed de redes sociales o un juego.
+    Esto permite a DigiPaws bloquear estas funciones según tus preferencias, ayudándote a mantener la concentración y reducir las distracciones en pantalla.\n\n
+    Puedes estar tranquilo, todos los datos de accesibilidad permanecen en tu dispositivo. Nunca compartimos ni transmitimos tus datos, garantizando que tu privacidad esté siempre protegida.
+    \n\n
+</string>
+
+    <string name="accessibility_permission_usage_tracker">
+    ESTA FUNCIÓN REQUIERE EL PERMISO DE MOSTRAR SOBRE OTRAS APLICACIONES (DRAW OVER OTHER APPS) PARA FUNCIONAR. ACTÍVALO PRIMERO Y DESPUÉS ACTIVA ESTE SERVICIO. REINICIA SI EL SERVICIO NO APARECE.\n\n
+
+    Activar esto desbloqueará lo siguiente en DigiPaws:\n1. Contar el número de reels/tiktoks deslizados\n2. Una superposición flotante que muestra el tiempo transcurrido\n\n
+    DigiPaws necesita acceso a los datos de accesibilidad para saber cuándo abres una función específica dentro de una aplicación, como un feed de redes sociales o un juego.
+    Esto permite a DigiPaws bloquear estas funciones según tus preferencias, ayudándote a mantener la concentración y reducir las distracciones en pantalla.\n\n
+    Puedes estar tranquilo, todos los datos de accesibilidad permanecen en tu dispositivo. Nunca compartimos ni transmitimos tus datos, garantizando que tu privacidad esté siempre protegida.
+    \n\n
+</string>
+
+    <string name="accessibility_permission_keyword_blocker">
+    Activar esto desbloqueará lo siguiente en DigiPaws:\n1. Bloquear palabras clave personalizadas\n2. Bloquear contenido como material para adultos\n\n
+    DigiPaws necesita acceso a los datos de accesibilidad para saber cuándo abres una función específica dentro de una aplicación, como un feed de redes sociales o un juego.
+    Esto permite a DigiPaws bloquear estas funciones según tus preferencias, ayudándote a mantener la concentración y reducir las distracciones en pantalla.\n\n
+    Puedes estar tranquilo, todos los datos de accesibilidad permanecen en tu dispositivo. Nunca compartimos ni transmitimos tus datos, garantizando que tu privacidad esté siempre protegida.
+    \n\n
+</string>
+
+    <string name="accessibility_permission_general_features">
+    Activar esto desbloqueará lo siguiente en DigiPaws:\n1. Modo de concentración: bloquea distracciones durante un periodo de tiempo determinado.\n2. Anti-desinstalación (configuración necesaria para su funcionamiento)\n\n
+    DigiPaws necesita acceso a los datos de accesibilidad para saber cuándo abres una función específica dentro de una aplicación, como un feed de redes sociales o un juego.
+    Esto permite a DigiPaws bloquear estas funciones según tus preferencias, ayudándote a mantener la concentración y reducir las distracciones en pantalla.\n\n
+    Puedes estar tranquilo, todos los datos de accesibilidad permanecen en tu dispositivo. Nunca compartimos ni transmitimos tus datos, garantizando que tu privacidad esté siempre protegida.
+    \n\n
+</string>
+
+    <string name="admin_permission_desc">Anti-desinstalación de DigiPaws</string>
+    <string name="title">Título</string>
+    <string name="close">Cerrar</string>
+    <string name="proceed">Continuar</string>
+    <string name="please_enable_device_admin">Concede permiso de administrador del dispositivo para acceder a esta función</string>
+    <string name="setup_complete">Configuración completada</string>
+    <string name="enter_setup">Entrar en la configuración</string>
+    <string name="enabled">Activado</string>
+    <string name="start">Iniciar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="manage_keyword_blockers">Gestionar bloqueadores de palabras clave</string>
+    <string name="ok">OK</string>
+    <string name="anti_uninstall_removed">Anti-desinstalación eliminada</string>
+    <string name="failed">Error</string>
+    <string name="incorrect_password_please_try_again">Contraseña incorrecta. Inténtalo de nuevo.</string>
+    <string name="retry">Reintentar</string>
+    <string name="start_time">Hora de inicio: %1$d:%2$d</string>
+    <string name="end_time_must_be_after_start_time_has_passed">La hora de fin debe ser posterior a la hora de inicio</string>
+    <string name="end_time">Hora de fin: %02d:%02d</string>
+    <string name="start_time_02d_02d">Hora de inicio: %02d:%02d</string>
+    <string name="specify_cheat_hours">Especificar horas de trampa</string>
+    <string name="remaining_time_anti_uninstall">Te quedan %1$d días para desbloquear la anti-desinstalación</string>
+    <string name="add_a_new_keyword">Añadir una nueva palabra clave</string>
+    <string name="you_scrolled_reels">Has deslizado %1$d reels</string>
+    <string name="you_had_an_attention_span_of_seconds_video">Tuviste un tiempo de atención de %1$.2f segundos por vídeo</string>
+    <string name="failed_to_launch_system_digital_wellbeing">Error al iniciar Bienestar digital del sistema</string>
+    <string name="reel_count">Recuento de reels</string>
+    <string name="short_videos_scrolled">vídeos cortos deslizados</string>
+    <string name="seconds_video">segundos/vídeo</string>
+    <string name="app_s_selected">%1$d aplicación(es) seleccionada(s)</string>
+    <string name="please_specify_start_time_first">Especifica primero la hora de inicio</string>
+    <string name="please_type_a_title">Introduce un título</string>
+    <string name="please_select_a_start_time">Selecciona una hora de inicio</string>
+    <string name="please_select_an_end_time">Selecciona una hora de fin</string>
+    <string name="please_select_a_few_apps">Selecciona algunas aplicaciones</string>
+    <string name="cheat_timings">%1$d:%2$d a %3$d:%4$d</string>
+    <string name="configure_warning_screen">Pantalla de aviso</string>
+    <string name="proceed_in">Espera %1$d segundos antes de pulsar continuar</string>
+    <string name="to">Hasta</string>
+    <string name="please_specify_time">Por favor, especifica la hora</string>
+    <string name="from">Desde</string>
+    <string name="end">Fin</string>
+    <string name="accept">Aceptar</string>
+    <string name="accessibility_perm_desc">DigiPaws utiliza el permiso de Accesibilidad para ofrecer funciones como la supervisión de aplicaciones y el seguimiento del uso para mejorar tu experiencia. Este permiso permite a DigiPaws detectar la actividad de las aplicaciones y ayudar a gestionar el uso del dispositivo de forma eficaz. Puedes estar tranquilo, todos los datos se procesan localmente en tu dispositivo y nunca se envían a ningún servidor ni a terceros. Tu privacidad y la seguridad de tus datos son nuestra máxima prioridad.\n\nAl pulsar Aceptar, reconoces y aceptas lo anterior.</string>
+    <string name="reject">Rechazar</string>
+    <string name="peel_the_onions">Pela las cebollas</string>
+    <string name="fix_your_life">Arregla tu vida</string>
+    <string name="perform_actions_like_a_back_press">Realizar acciones como pulsar atrás</string>
+    <string name="read_content_on_screen">Leer contenido en pantalla</string>
+    <string name="this_will_allow_digipaws_to">Esto permitirá a DigiPaws:</string>
+    <string name="enable_2">Habilitar %1$s</string>
+    <string name="device_admin_perm">DigiPaws utiliza el permiso de Administrador del dispositivo para aumentar la seguridad y bloquear la desinstalación de DigiPaws hasta un periodo específico. Todos los datos permanecen almacenados de forma segura en tu dispositivo y nunca se comparten externamente.</string>
+    <string name="prevent_uninstallation_attempts_until_a_set_condition_is_met">Evita intentos de desinstalación hasta que se cumpla una condición establecida</string>
+
+    <string name="device_perm_draw_over_other_apps">DigiPaws utiliza el permiso "Mostrar sobre otras aplicaciones" para mostrar una pequeña superposición flotante en la pantalla. Esta superposición rastrea el número de reels vistos y el tiempo empleado, ayudando a los usuarios a ser más conscientes de su uso en tiempo real.</string>
+    <string name="show_time_elapsed_on_phone">Mostrar el tiempo transcurrido en el teléfono</string>
+    <string name="calculate_how_many_reels_tiktok_short_videos_you_scroll_per_day">Calcular cuántos reels/TikTok/vídeos cortos deslizas al día</string>
+    <string name="plan_a_robbery">Planear un atraco</string>
+    <string name="please_provide_display_over_other_apps_permission_to_access_this_feature">Concede el permiso de mostrar sobre otras aplicaciones para acceder a esta función</string>
+    <string name="find_digipaws_and_press_enable">Busca DigiPaws y pulsa habilitar</string>
+    <string name="discard_changes">¿Descartar cambios?</string>
+    <string name="are_you_sure_you_want_to_discard_all_changes_and_exit">¿Seguro que quieres descartar todos los cambios y salir?</string>
+    <string name="yes">Sí</string>
+    <string name="join_discord">Únete a Discord</string>
+    <string name="follow_us_on_instagram">Síguenos en Instagram</string>
+    <string name="support">Soporte</string>
+    <string name="if_you_enable_this_you_won_t_be_able_to_change_configurations_such_as_adding_blocked_apps_keywords_and_more">Si activas esto, no podrás cambiar configuraciones como añadir aplicaciones bloqueadas, palabras clave y más hasta eliminar la anti-desinstalación. Los cambios actuales se usarán durante todo el periodo.</string>
+    <string name="alert">¡Alerta!</string>
+    <string name="i_understand">Entiendo</string>
+    <string name="are_you_sure_you_want_to_turn_on_anti_uninstall_there_is_no_turning_back">¿ESTÁS SEGURO DE QUE QUIERES ACTIVAR LA ANTI-DESINSTALACIÓN? No hay vuelta atrás…</string>
+    <string name="about_view_blocker">Acerca del bloqueador de vistas</string>
+    <string name="this_option_has_the_ability_to_block_youtube_shorts_and_instagram_reels_while_allowing_access_to_other_app_features">Esta opción permite bloquear YouTube Shorts e Instagram Reels, manteniendo el acceso al resto de funciones de la aplicación.</string>
+    <string name="help_time_limit_blocker">Esta opción bloquea las aplicaciones seleccionadas cuando se alcanza el límite de tiempo diario.</string>
+    <string name="configure_blocker">Configurar bloqueador</string>
+    <string name="select_apps">Seleccionar aplicaciones</string>
+    <string name="setup_auto_focus">Configurar concentración automática</string>
+    <string name="hello_blank_fragment">Hola, fragmento en blanco</string>
+    <string name="join_telegram">Unirse a Telegram</string>
+</resources>

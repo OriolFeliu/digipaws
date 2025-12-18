@@ -171,7 +171,8 @@
 	<string name="are_you_sure_you_want_to_turn_on_anti_uninstall_there_is_no_turning_back">ÊTES VOUS SUR DE VOULOIR ACTIVER L\'ANTI-DESINSTALLATION? Il n\'y a pas de retour en arrière...</string>
 	<string name="about_view_blocker">About View Blocker</string>
 	<string name="this_option_has_the_ability_to_block_youtube_shorts_and_instagram_reels_while_allowing_access_to_other_app_features">Cette option permet de bloquer les courts métrages YouTube et les Reels Instagram tout en autorisant l\'accès à d\'autres fonctionnalités de l\'application.</string>
-	<string name="configure_blocker">Configurer le Bloqueur</string>
+    <string name="help_time_limit_blocker">Cette option bloque les applications sélectionnées une fois la limite de temps quotidienne atteinte.</string>
+    <string name="configure_blocker">Configurer le Bloqueur</string>
 	<string name="select_apps">Selectionnez les applications</string>
 	<string name="setup_auto_focus">Setup Auto-Focus</string>
 	<string name="select_all">Selectionner tout</string>

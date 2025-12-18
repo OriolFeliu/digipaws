@@ -83,6 +83,8 @@ class MainActivity : AppCompatActivity() {
 
     private lateinit var selectFocusModeUnblockedAppsLauncher: ActivityResultLauncher<Intent>
 
+    private lateinit var selectTimeLimitUnblockedAppsLauncher: ActivityResultLauncher<Intent>
+
     private lateinit var selectOverlayAppsLauncher: ActivityResultLauncher<Intent>
 
     private lateinit var selectBlockedKeywords: ActivityResultLauncher<Intent>
@@ -362,6 +364,14 @@ class MainActivity : AppCompatActivity() {
             )
             selectFocusModeUnblockedAppsLauncher.launch(intent, options)
         }
+        binding.selectTimeLimitBlockedApps.setOnClickListener {
+            val intent = Intent(this, SelectAppsActivity::class.java)
+            intent.putStringArrayListExtra(
+                "PRE_SELECTED_APPS",
+                ArrayList(savedPreferencesLoader.getFocusModeSelectedApps())
+            )
+            selectTimeLimitUnblockedAppsLauncher.launch(intent, options)
+        }
         binding.autoFocus.setOnClickListener {
             val intent = Intent(this, TimedActionActivity::class.java)
             intent.putExtra("selected_mode", TimedActionActivity.MODE_AUTO_FOCUS)
@@ -448,6 +458,9 @@ class MainActivity : AppCompatActivity() {
         binding.appBlockerStatusChip.setOnClickListener {
             makeAccessibilityInfoDialog("App Blocker", AppBlockerService::class.java)
         }
+        binding.timeLimitBlockerStatusChip.setOnClickListener {
+            makeAccessibilityInfoDialog("App Blocker", AppBlockerService::class.java)
+        }
         binding.viewBlockerStatusChip.setOnClickListener {
             makeAccessibilityInfoDialog("View Blocker", ViewBlockerService::class.java)
         }
@@ -494,6 +507,13 @@ class MainActivity : AppCompatActivity() {
             MaterialAlertDialogBuilder(this)
                 .setTitle(getString(R.string.about_view_blocker))
                 .setMessage(getString(R.string.this_option_has_the_ability_to_block_youtube_shorts_and_instagram_reels_while_allowing_access_to_other_app_features))
+                .setPositiveButton(getString(R.string.ok), null)
+                .show()
+        }
+        binding.helpTimeLimitBlocker.setOnClickListener {
+            MaterialAlertDialogBuilder(this)
+                .setTitle(getString(R.string.about_time_limit_blocker))
+                .setMessage(getString(R.string.help_time_limit_blocker))
                 .setPositiveButton(getString(R.string.ok), null)
                 .show()
         }
@@ -606,6 +626,16 @@ class MainActivity : AppCompatActivity() {
                     autoFocus.isEnabled = isAppBlockerOn
                 }
 
+                updateChip(
+                    isAppBlockerOn,
+                    binding.timeLimitBlockerStatusChip,
+                    binding.timeLimitModeWarning
+                )
+                binding.apply {
+                    btnConfigTimeLimitBlocker.isEnabled = isAppBlockerOn
+                    selectTimeLimitBlockedApps.isEnabled = isAppBlockerOn
+                }
+
                 // Anti-Uninstall settings
                 binding.btnUnlockAntiUninstall.isEnabled = isAntiUninstallOn
 
@@ -642,6 +672,10 @@ class MainActivity : AppCompatActivity() {
                     val isFocusedModeOn = savedPreferencesLoader.getFocusModeData().isTurnedOn
                     binding.selectFocusBlockedApps.isEnabled = !isFocusedModeOn
                     binding.startFocusMode.isEnabled = !isFocusedModeOn
+
+                    /*val isTimeLimitBlockerOn = savedPreferencesLoader.getFocusModeData().isTurnedOn
+                    binding.selectTimeLimitBlockedApps.isEnabled = !isFocusedModeOn
+                    binding.btnConfigTimeLimitBlocker.isEnabled = !isFocusedModeOn*/
                 }
 
                 if(isGeneralSettingsOn){
